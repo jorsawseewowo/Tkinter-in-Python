@@ -1,0 +1,18 @@
+from tkinter import *
+window = Tk()
+window.title("Tkinter thing")
+window.geometry("400x300")
+greeting = Label(text="This is Tkinter", fg='black', bg='white')
+button = Button(text="Click here", bg='black', fg='white')
+entry=Entry(fg="yellow", bg="blue", width=50)
+greeting.pack()
+button.pack()
+entry.pack()
+
+frame = Frame(master=window, relief=RAISED, borderwidth=5)
+frame.pack()
+label = Label(master=frame, text='Sample Frame')
+label.pack()
+textbox = Text(fg='green', bg='yellow')
+textbox.pack()
+window.mainloop()
